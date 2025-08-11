@@ -1,0 +1,14 @@
+.sec2{
+    background-image:url(./images/bg-header-desktop.png);
+    padding-left: 600px;
+    padding-top: 30px;
+}
+
+.sec2 img{
+    width: 80px;
+}
+.sec3{
+    padding-left: 420px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
